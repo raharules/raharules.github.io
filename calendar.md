@@ -22,7 +22,7 @@ NEXT UP:
 <b>December 6:</b> COR NOVUM with Hudson Baroque
 <br>
 <br>
-<b>December 22:</b> Dowland | Life and Works
+<b>December 22:</b> JOHN DOWLAND | Triumphs and Tears
 <br>Audio/Film
 <br>New York City
 <br>
